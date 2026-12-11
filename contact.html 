@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nova Business</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Nova Business</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Get In Touch</h2>
+            <p>
+                We are always happy to hear from you.
+                Send us your questions and ideas.
+            </p>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <p>Email: novabusiness@gmail.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Tamil Nadu, India</p>
+        </section>
+
+        <section>
+            <h2>Send Us a Message</h2>
+
+            <form>
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <br><br>
+
+                <label for="email">Your Email:</label><br>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="message">Your Message:</label><br>
+                <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+                <br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nova Business. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
