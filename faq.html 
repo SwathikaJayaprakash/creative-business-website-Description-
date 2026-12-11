@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Nova Business</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Frequently Asked Questions</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>How Can We Help You?</h2>
+            <p>Find answers to some common questions about our services.</p>
+        </section>
+
+        <section>
+            <h3>1. What is Nova Business?</h3>
+            <p>Nova Business provides creative and digital business solutions.</p>
+
+            <h3>2. What services do you offer?</h3>
+            <p>We offer web development, digital marketing, graphic design and consulting.</p>
+
+            <h3>3. How can I contact you?</h3>
+            <p>You can reach us through our contact page.</p>
+
+            <h3>4. Do you provide customer support?</h3>
+            <p>Yes, we are happy to assist our customers with their queries.</p>
+
+            <h3>5. Can I request a custom service?</h3>
+            <p>Yes, you can contact us to discuss your requirements.</p>
+        </section>
+
+        <section>
+            <h2>Still Have Questions?</h2>
+            <p>Feel free to contact our team for more information.</p>
+            <a href="contact.html">Contact Us</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nova Business. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
